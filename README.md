@@ -167,18 +167,14 @@ Exploring new ideas in mobile development, artificial intelligence, web engineer
 
 ---
 
-##  Pixel Universe
+## Code in Motion
 
 <p align="center">
-  <img src="./pixel-universe.svg" width="100%" alt="Fatimaverse animated pixel art"/>
-</p>
-
-<p align="center">
-  <i>A little universe of code, creativity and curiosity.</i>
+  <img src="./pixel-universe.svg" width="100%"
+       alt="Decorative animated pixel art"/>
 </p>
 
 ---
-
 
 ## 06 / Currently Exploring
 
