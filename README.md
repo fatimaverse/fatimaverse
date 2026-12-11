@@ -149,20 +149,19 @@ Exploring new ideas in mobile development, artificial intelligence, web engineer
 
 ---
 
+
 ## 05 / GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fatimaverse&show_icons=true&hide_border=true&bg_color=191326&title_color=C4B5FD&text_color=E9D5FF&icon_color=A78BFA" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatimaverse&layout=compact&hide_border=true&bg_color=191326&title_color=C4B5FD&text_color=E9D5FF" alt="Most used languages"/>
+  <img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/>
+  <img width="49%" src="./profile/languages.svg" alt="Most used languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=fatimaverse&hide_border=true&background=191326&ring=A78BFA&fire=E879F9&currStreakLabel=C4B5FD&sideLabels=E9D5FF&dates=C4B5FD&currStreakNum=E9D5FF&sideNums=E9D5FF" alt="GitHub streak"/>
 </p>
 
----
 
----
 
 
 ---
