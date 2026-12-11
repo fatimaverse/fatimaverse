@@ -164,17 +164,21 @@ Exploring new ideas in mobile development, artificial intelligence, web engineer
 
 ---
 
-## Contribution Universe
+
+---
+
+##  Pixel Universe
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatimaverse/fatimaverse/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fatimaverse/fatimaverse/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/fatimaverse/fatimaverse/output/snake.svg" alt="Animated contribution snake"/>
-  </picture>
+  <img src="./pixel-universe.svg" width="100%" alt="Fatimaverse animated pixel art"/>
+</p>
+
+<p align="center">
+  <i>A little universe of code, creativity and curiosity.</i>
 </p>
 
 ---
+
 
 ## 06 / Currently Exploring
 
