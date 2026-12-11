@@ -1,21 +1,13 @@
 
-<div align="center">
 
-# F A T I M A V E R S E
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Fatimaverse"/>
+</p>
 
-### Where code meets creativity.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Fatima+Tuz+Zahra;Computer+Science+Undergraduate;Flutter+%26+Web+Developer;Exploring+AI+%26+Cybersecurity;Where+Code+Meets+Creativity" alt="Animated introduction"/>
+</p>
 
-**DEVELOP · DESIGN · DISCOVER**
-
----
-
-# Hello, I'm Fatima Tuz Zahra.
-
-Computer Science Undergraduate | Aspiring Software Developer
-
-Islamabad, Pakistan
-
-</div>
 
 ## 01 / About Me
 
