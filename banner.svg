@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg">
+      <stop stop-color="#151024"/>
+      <stop offset="1" stop-color="#39234f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+
+  <g fill="#d9c4ff">
+    <circle cx="90" cy="65" r="3">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="70" r="4">
+      <animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="230" r="2"/>
+    <circle cx="180" cy="240" r="3"/>
+    <circle cx="340" cy="35" r="2"/>
+    <circle cx="820" cy="260" r="2"/>
+  </g>
+
+  <g transform="translate(600 65)">
+    <ellipse rx="68" ry="20" transform="rotate(-18)" fill="none" stroke="#c4a4ef" stroke-width="2"/>
+    <circle r="28" fill="#b99ae8"/>
+    <circle cx="12" cy="-8" r="26" fill="#291b3e"/>
+  </g>
+
+  <text x="600" y="155" text-anchor="middle" fill="#f0e5ff" font-family="Georgia,serif" font-size="56" letter-spacing="10">FATIMAVERSE</text>
+
+  <text x="600" y="198" text-anchor="middle" fill="#d9bce9" font-family="sans-serif" font-size="22">Where code meets creativity.</text>
+
+  <text x="600" y="252" text-anchor="middle" fill="#bda9d6" font-family="sans-serif" font-size="14" letter-spacing="5">DEVELOP · DESIGN · DISCOVER</text>
+</svg>
